@@ -1,0 +1,32 @@
+.match-card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.match-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.card-header {
+    font-weight: bold;
+    font-size: 18px;
+}
+.vs {
+    font-weight: bold;
+    color: #ff9800;
+}
+.match-date {
+    font-size: 14px;
+    color: #777;
+}
+.score-box .team-score {
+    text-align: center;
+}
+.score-box .team-score h4 {
+    font-size: 28px;
+    margin-bottom: 0;
+}
+.btn-primary {
+    border-radius: 20px;
+    padding: 5px 20px;
+}
